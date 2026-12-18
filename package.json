@@ -1,15 +1,21 @@
+
 {
   "name": "geomotion-ai-mcp",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Independent cloud MCP server for generating animated map explainer videos for Claude.",
-  "scripts": {"start": "node src/server.js", "dev": "node --watch src/server.js"},
-  "engines": {"node": ">=20"},
+  "description": "Independent cloud MCP server for animated map videos.",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.1",
     "express": "^5.1.0",
     "zod": "^3.25.76",
-    "playwright": "^1.58.2"
+    "sharp": "^0.34.5"
   }
 }
