@@ -1,0 +1,13 @@
+{
+  "title": "The Route That Connected Two Worlds",
+  "subtitle": "A short geographic journey across the map",
+  "points": [
+    {"label": "London", "latitude": 51.5072, "longitude": -0.1276},
+    {"label": "Istanbul", "latitude": 41.0082, "longitude": 28.9784},
+    {"label": "Almaty", "latitude": 43.2389, "longitude": 76.8897}
+  ],
+  "durationSeconds": 10,
+  "aspectRatio": "9:16",
+  "theme": "midnight",
+  "footer": "A JOURNEY ACROSS CONTINENTS"
+}
